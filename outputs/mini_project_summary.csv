@@ -1,0 +1,5 @@
+Scenario,Patients Completed,Avg Total Time (min),Avg Total Wait (min),Avg Wait Reg,Avg Wait Consult,Avg Wait Test,Avg Wait Pharm,Util Reg,Util Doc,Util Lab,Util Pharm
+Baseline,141,355.17,325.86,90.29,158.37,76.38,0.82,50.1,76.6,97.1,43.6
+Higher Load,245,580.52,553.03,306.21,229.85,15.9,1.07,64.3,94.7,94.2,54.2
+Add 1 Doctor,229,397.88,369.62,231.24,31.28,105.31,1.79,58.9,63.9,99,53.8
+Add 1 Lab Unit,242,560.97,533.99,292.4,240,0.65,0.94,68.7,98.9,52.1,55.6
